@@ -1,0 +1,6 @@
+dlvenv/
+data/
+drowsiness_model.h5
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
